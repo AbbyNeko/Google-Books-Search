@@ -16,8 +16,8 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.21.2",
-    "mongoose": "^8.9.5"
+    "express": "^4.22.3",
+    "mongoose": "^8.24.10"
   },
   "devDependencies": {
     "nodemon": "^3.0.1"
